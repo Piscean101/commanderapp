@@ -1,7 +1,7 @@
 {
   "name": "commander",
   "version": "0.1.0",
-  "homepage": "piscean101.github.io/commander",
+  "homepage": "piscean101.github.io/commanderapp",
   "private": true,
   "dependencies": {
     "cra-template": "1.2.0",
